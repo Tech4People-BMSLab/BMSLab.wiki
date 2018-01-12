@@ -1,1 +1,1 @@
-(c) BMSLab
+© BMSLab
